@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuildAuto", "BuildAuto\BuildAuto.csproj", "{FBD60C38-7D22-48CD-9D4B-A9D52E804FF4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FBD60C38-7D22-48CD-9D4B-A9D52E804FF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBD60C38-7D22-48CD-9D4B-A9D52E804FF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBD60C38-7D22-48CD-9D4B-A9D52E804FF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBD60C38-7D22-48CD-9D4B-A9D52E804FF4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {663C8269-85F3-480A-BB41-0594058D9CFE}
+	EndGlobalSection
+EndGlobal
